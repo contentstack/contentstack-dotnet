@@ -1,3 +1,9 @@
+### Version: 3.2.1
+#### Date: Dec-29-2026
+
+##### Fix:
+- Updated `System.Text.Json` to 10.0.16 to resolve SNYK-DOTNET-SYSTEMTEXTJSON-24337539. No API changes.
+
 ### Version: 3.2.0
 #### Date: Aug-3-2026
 
